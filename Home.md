@@ -9,10 +9,10 @@ mAh: 255 ;
 **Charge**
 
 _Hxj8002 Audio Amp_
-1w @ 5v 200mA
+1w @ 5v **200mA**
 
 _Seeed Studio XIAO ESP32S3 Esp32_
-Max current 150 mA
+Max current **150** mA
 PlatforIo Name  Seeed Studio XIAO ESP/"S/
 
 Batterie recommandée pour Esp32 Xiao
