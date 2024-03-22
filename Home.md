@@ -1,1 +1,22 @@
 Le dépot Grelot effectue un remplacement et une modernisation du dépot Rudolph en utilisant une technologie Esp32 Xiao .
+
+## **Alimentation**
+Sera fournie par 3 X CR2032; 
+Volt: 3.0; 
+Size (mm): 20 X 3.2; 
+mAh: 255 ; 
+
+**Charge**
+
+_Hxj8002 Audio Amp_
+1w @ 5v 200mA
+
+_Seeed Studio XIAO ESP32S3 Esp32_
+Max current 150 mA
+PlatforIo Name  Seeed Studio XIAO ESP/"S/
+
+Batterie recommandée pour Esp32 Xiao
+3.7V lithium battery.
+
+_Total current _
+150 + 200 Ma .... 255/350 = 44 minutes.
