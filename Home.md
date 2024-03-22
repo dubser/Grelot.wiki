@@ -22,5 +22,5 @@ _Total current _
 150 + 200 Ma .... 255/350 = 44 minutes.
 
 ## **Matériel**
-
+Le pinout du XIAO ESP32S3 est le même que le XIAO ESP32C3 
 ![](https://github.com/dubser/Grelot/blob/main/Ressources/xiao%20pinout.png)
