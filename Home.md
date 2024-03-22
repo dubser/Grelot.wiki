@@ -22,4 +22,5 @@ _Total current _
 150 + 200 Ma .... 255/350 = 44 minutes.
 
 ## **Matériel**
-https://github.com/dubser/Grelot/blob/main/Ressources/xiao%20pinout.png
+
+![](https://github.com/dubser/Grelot/blob/main/Ressources/xiao%20pinout.png)
