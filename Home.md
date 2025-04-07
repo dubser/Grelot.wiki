@@ -1,4 +1,4 @@
-Le dépot Grelot effectue un remplacement et une modernisation du dépot Rudolph en utilisant une technologie Esp32 Xiao .
+Le dépot Grelot effectue un remplacement et une modernisation du dépot Rudolph en utilisant une technologie Esp32 Xiao . Ce code a été édité et compilé sur VSC avec l'extension Platformio. 
 
 ## **Alimentation**
 Sera fournie par 3 X CR2032; 
